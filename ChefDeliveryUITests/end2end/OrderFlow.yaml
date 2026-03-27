@@ -1,0 +1,20 @@
+appId: br.com.alura.ChefDelivery
+---
+- launchApp
+- scrollUntilVisible:
+    element: "Açaí Panda"
+    direction: DOWN
+- assertVisible: "Açaí Panda"
+- tapOn: "Açaí Panda"
+- scroll
+- back
+- assertVisible: "Açaí Grande, Açaí na tigela de 700ml com granola, banana, leite condensado e morangos, R$ 13,99"
+- tapOn: "Açaí Grande"
+- tapOn:
+    id: "plus.circle.fill"
+- tapOn:
+    id: "plus.circle.fill"
+- assertVisible: "3"
+- tapOn: "Enviar pedido"
+- assertVisible: "Ok"
+- tapOn: "Ok"
